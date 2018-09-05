@@ -1,1 +1,5 @@
 Vs6ytkTOPSGNh3qfq2rsTjYKwJ/FzZu6mCJRS5JeyhIGyge/y7XOYFcWy2gzeLKxX04L1vMUkLj1odsKcW1GQg==
+
+
+
+DefaultEndpointsProtocol=https;AccountName=johngorter;AccountKey=Vs6ytkTOPSGNh3qfq2rsTjYKwJ/FzZu6mCJRS5JeyhIGyge/y7XOYFcWy2gzeLKxX04L1vMUkLj1odsKcW1GQg==;EndpointSuffix=core.windows.net
